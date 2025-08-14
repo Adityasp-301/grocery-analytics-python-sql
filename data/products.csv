@@ -1,0 +1,51 @@
+product_id,product_name,category,unit_price
+PROD001,Snacks Item 1,Snacks,29.05
+PROD002,Bakery Item 2,Bakery,65.92
+PROD003,Beverages Item 3,Beverages,17.91
+PROD004,Dairy Item 4,Dairy,71.32
+PROD005,Fruits Item 5,Fruits,47.21
+PROD006,Bakery Item 6,Bakery,288.84
+PROD007,Fruits Item 7,Fruits,181.97
+PROD008,Bakery Item 8,Bakery,77.19
+PROD009,Bakery Item 9,Bakery,91.07
+PROD010,Fruits Item 10,Fruits,193.35
+PROD011,Fruits Item 11,Fruits,126.9
+PROD012,Frozen Foods Item 12,Frozen Foods,326.39
+PROD013,Snacks Item 13,Snacks,121.97
+PROD014,Fruits Item 14,Fruits,76.28
+PROD015,Beverages Item 15,Beverages,93.78
+PROD016,Dairy Item 16,Dairy,369.5
+PROD017,Beverages Item 17,Beverages,84.59
+PROD018,Dairy Item 18,Dairy,414.82
+PROD019,Snacks Item 19,Snacks,37.17
+PROD020,Snacks Item 20,Snacks,154.88
+PROD021,Snacks Item 21,Snacks,247.5
+PROD022,Fruits Item 22,Fruits,55.34
+PROD023,Fruits Item 23,Fruits,114.16
+PROD024,Snacks Item 24,Snacks,161.23
+PROD025,Bakery Item 25,Bakery,114.51
+PROD026,Bakery Item 26,Bakery,290.09
+PROD027,Dairy Item 27,Dairy,255.57
+PROD028,Snacks Item 28,Snacks,124.89
+PROD029,Beverages Item 29,Beverages,136.86
+PROD030,Snacks Item 30,Snacks,13.82
+PROD031,Frozen Foods Item 31,Frozen Foods,701.66
+PROD032,Bakery Item 32,Bakery,56.14
+PROD033,Beverages Item 33,Beverages,66.19
+PROD034,Fruits Item 34,Fruits,113.04
+PROD035,Dairy Item 35,Dairy,251.37
+PROD036,Bakery Item 36,Bakery,31.03
+PROD037,Fruits Item 37,Fruits,83.91
+PROD038,Snacks Item 38,Snacks,95.63
+PROD039,Vegetables Item 39,Vegetables,96.49
+PROD040,Snacks Item 40,Snacks,230.08
+PROD041,Bakery Item 41,Bakery,183.62
+PROD042,Snacks Item 42,Snacks,234.01
+PROD043,Fruits Item 43,Fruits,176.83
+PROD044,Snacks Item 44,Snacks,100.17
+PROD045,Vegetables Item 45,Vegetables,29.36
+PROD046,Dairy Item 46,Dairy,313.39
+PROD047,Dairy Item 47,Dairy,178.43
+PROD048,Bakery Item 48,Bakery,22.73
+PROD049,Frozen Foods Item 49,Frozen Foods,785.88
+PROD050,Beverages Item 50,Beverages,145.85
